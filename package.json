@@ -1,0 +1,39 @@
+{
+  "name": "hie-opt-out-guide",
+  "version": "1.0.0",
+  "description": "A website to help people opt out of Health Information Exchange (HIE) sharing and protect their medical privacy rights.",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "build": "node scripts/build.mjs",
+    "dev": "npm run build && cf dev",
+    "preview": "npm run build && cf previews deploy",
+    "deploy": "npm run build && cf deploy",
+    "test": "node --test worker/ scripts/"
+  },
+  "keywords": [
+    "health",
+    "privacy",
+    "HIE",
+    "medical-records",
+    "opt-out",
+    "HIPAA",
+    "healthcare"
+  ],
+  "author": "Lina Gupta",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://hie.linagupta.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Thefonze74065/hie-opt-out-guide.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Thefonze74065/hie-opt-out-guide/issues"
+  },
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "cf": "1.4.0",
+    "typescript": "^7.1.2",
+    "wrangler": "^4.177.0"
+  }
+}

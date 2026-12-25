@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find your state - HIE Opt-Out Guide</title>
+    <meta name="description" content="Pick your state to see whether your medical records are shared by default, and the steps to opt out.">
+    <meta name="theme-color" content="#ffd45c">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/shared.css">
+    <link rel="stylesheet" href="assets/css/states.css">
+</head>
+<body>
+    <nav class="nav">
+        <!-- Navigation will be populated by navigation.js -->
+    </nav>
+
+    <main>
+        <div id="browse">
+            <div class="band"><div class="container finder">
+                    <div>
+                        <h1>Find your state</h1>
+                        <p>See whether your records are shared unless you act, and the steps to opt out.</p>
+                        <form class="picker" action="states.html" method="get">
+                            <label for="state-dropdown">Your state</label>
+                            <div class="picker-row">
+                                <select id="state-dropdown" name="state" required>
+                                    <option value="">Choose a state</option>
+                                    <option value="al">Alabama</option>
+                                    <option value="ak">Alaska</option>
+                                    <option value="az">Arizona</option>
+                                    <option value="ar">Arkansas</option>
+                                    <option value="ca">California</option>
+                                    <option value="co">Colorado</option>
+                                    <option value="ct">Connecticut</option>
+                                    <option value="de">Delaware</option>
+                                    <option value="dc">District of Columbia</option>
+                                    <option value="fl">Florida</option>
+                                    <option value="ga">Georgia</option>
+                                    <option value="hi">Hawaii</option>
+                                    <option value="id">Idaho</option>
+                                    <option value="il">Illinois</option>
+                                    <option value="in">Indiana</option>
+                                    <option value="ia">Iowa</option>
+                                    <option value="ks">Kansas</option>
+                                    <option value="ky">Kentucky</option>
+                                    <option value="la">Louisiana</option>
+                                    <option value="me">Maine</option>
+                                    <option value="md">Maryland</option>
+                                    <option value="ma">Massachusetts</option>
+                                    <option value="mi">Michigan</option>
+                                    <option value="mn">Minnesota</option>
+                                    <option value="ms">Mississippi</option>
+                                    <option value="mo">Missouri</option>
+                                    <option value="mt">Montana</option>
+                                    <option value="ne">Nebraska</option>
+                                    <option value="nv">Nevada</option>
+                                    <option value="nh">New Hampshire</option>
+                                    <option value="nj">New Jersey</option>
+                                    <option value="nm">New Mexico</option>
+                                    <option value="ny">New York</option>
+                                    <option value="nc">North Carolina</option>
+                                    <option value="nd">North Dakota</option>
+                                    <option value="oh">Ohio</option>
+                                    <option value="ok">Oklahoma</option>
+                                    <option value="or">Oregon</option>
+                                    <option value="pa">Pennsylvania</option>
+                                    <option value="ri">Rhode Island</option>
+                                    <option value="sc">South Carolina</option>
+                                    <option value="sd">South Dakota</option>
+                                    <option value="tn">Tennessee</option>
+                                    <option value="tx">Texas</option>
+                                    <option value="ut">Utah</option>
+                                    <option value="vt">Vermont</option>
+                                    <option value="va">Virginia</option>
+                                    <option value="wa">Washington</option>
+                                    <option value="wv">West Virginia</option>
+                                    <option value="wi">Wisconsin</option>
+                                    <option value="wy">Wyoming</option>
+                                </select>
+                                <button type="submit" class="btn">Show my steps</button>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="state-map"></div>
+            </div></div>
+            <section class="section"><div class="container">
+                    <h2>All states and D.C.</h2>
+                    <ul class="state-list" id="state-list"></ul>
+                    <noscript><p>The state guides need JavaScript. You can turn it on in your browser's settings.</p></noscript>
+            </div></section>
+            <section class="section tint" id="understanding-opt-outs">
+            <div class="container">
+                <h2>State exchanges and national networks</h2>
+                <p class="lead">Opting out of one usually doesn't opt you out of the other.</p>
+                <div class="cols">
+                    <div>
+                        <h3>State exchanges</h3>
+                        <p>Many states have their own exchange, run by the state, a nonprofit or both. For example:</p>
+                        <ul>
+                            <li><strong>North Carolina:</strong> NC HealthConnex</li>
+                            <li><strong>New York:</strong> SHIN-NY, a network of regional exchanges</li>
+                            <li><strong>California:</strong> Manifest MedEx and other exchanges</li>
+                            <li><strong>Texas:</strong> Healthconnect Texas and other regional exchanges</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3>National networks</h3>
+                        <p>Hospitals and clinics also use networks such as Epic Care Everywhere, Carequality, CommonWell, eHealth Exchange and TEFCA. <a href="about.html#networks">What these are</a></p>
+                        <p>Ask each hospital or clinic which ones it uses and <a href="providers.html">how to opt out</a>.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </div>
+
+        <article id="record" hidden>
+        <div class="band state"><div class="container">
+                    <a class="all-states no-print" href="states.html">Choose another state</a>
+                <h1 id="state-name"></h1>
+                <div id="state-summary"></div>
+        </div></div>
+        <div class="container state-body" id="state-body"></div>
+    </article>
+    </main>
+
+    <footer class="footer">
+        <!-- Footer will be populated by navigation.js -->
+    </footer>
+
+    <script src="assets/js/navigation.js"></script>
+    <script src="data/state-index.js"></script>
+    <script src="data/link-status.js"></script>
+    <script src="assets/js/state-map.js"></script>
+    <script src="assets/js/states.js"></script>
+</body>
+</html>

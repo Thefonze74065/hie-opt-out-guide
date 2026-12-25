@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ask your doctor or hospital - HIE Opt-Out Guide</title>
+    <meta name="description" content="What to ask your doctor or hospital about sharing your medical records, with opt-out steps for a few large providers.">
+    <meta name="theme-color" content="#ffd45c">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/shared.css">
+</head>
+<body>
+    <nav class="nav">
+        <!-- Navigation will be populated by navigation.js -->
+    </nav>
+
+    <main>
+        <div class="band">
+            <div class="container">
+                <h1>Ask your doctor or hospital</h1>
+                <p>Hospitals and clinics can share records through networks your state's opt-out doesn't cover. You ask each one.</p>
+                <nav class="toc"></nav>
+            </div>
+        </div>
+
+        <section class="section" id="ask">
+            <div class="container">
+                <h2>What to do</h2>
+                <div class="note">
+                    <h2>Checked December 25, 2026</h2>
+                    <p>This page was researched with AI from the linked sources, then approved by a person. Things change, so confirm before you rely on it.</p>
+                </div>
+                <ol class="steps">
+                    <li><h3>Check their privacy notice</h3><p>Look for "Notice of Privacy Practices" on their website. It may name the exchanges they use and who to contact.</p></li>
+                    <li><h3>Ask the right office</h3><p>Call and ask for the medical records office or the Privacy Officer. If they use MyChart, look for "Sharing Hub" or "Authorize Sharing" there first. Some hospitals let you opt out that way.</p></li>
+                    <li><h3>Name the networks</h3><p>"Do you share records through Care Everywhere, Carequality, CommonWell, eHealth Exchange, TEFCA or a state exchange? How do I opt out of each one?"</p></li>
+                    <li><h3>Get the answer in writing</h3><p>Many have their own form. If not, <a href="resources.html#letter">send our letter</a>. Federal law usually lets them say no, but some state laws give you more rights.</p></li>
+                </ol>
+                <p class="contact-source">Sources: <a href="https://carequality.org/resources/frequently-asked-questions/" target="_blank" rel="noopener">Carequality</a>, <a href="https://www.law.cornell.edu/cfr/text/45/164.522" target="_blank" rel="noopener">45 CFR 164.522</a>, <a href="https://themarkup.org/privacy/2026/10/15/mychart-health-data-opt-out-epic-notary-hipaa" target="_blank" rel="noopener">The Markup on MyChart</a></p>
+                <p><a href="about.html#networks">What these networks are</a></p>
+            </div>
+        </section>
+
+        <section class="section tint" id="providers">
+            <div class="container">
+                <h2>Steps for a few large providers</h2>
+                <div class="search">
+                    <label for="provider-search">Search for your healthcare provider</label>
+                    <input type="text" id="provider-search" class="search-input" autocomplete="off" aria-describedby="search-tips">
+                    <p id="search-tips">Try "Northwestern", "Duke Health", "Chicago", or your state name</p>
+                    <p id="search-status" role="status"></p>
+                </div>
+
+                <div id="provider-results" class="records pairs"></div>
+
+            </div>
+        </section>
+
+        <section class="section" id="request-provider" hidden>
+            <div class="container">
+                <h2>Ask us to add a provider</h2>
+                <form id="request-form" class="request-form">
+                    <p>Tell us which provider to add. <strong>Please don't include any health information.</strong></p>
+
+                    <label for="request-name">Provider or health system</label>
+                    <input type="text" id="request-name" name="provider" required maxlength="200" autocomplete="off">
+
+                    <label for="request-location">City and state</label>
+                    <input type="text" id="request-location" name="location" required maxlength="200" autocomplete="off">
+
+                    <label for="request-email">Your email (optional, only if you'd like a reply)</label>
+                    <input type="email" id="request-email" name="email" maxlength="254" autocomplete="email">
+
+                    <div class="visually-hidden" aria-hidden="true">
+                        <label for="request-website">Leave this empty</label>
+                        <input type="text" id="request-website" name="website" tabindex="-1" autocomplete="off">
+                    </div>
+
+                    <button type="submit" class="btn">Send Request</button>
+                    <p id="request-status" role="status"></p>
+                    <p class="request-privacy">We email your request to the person who runs this site. We don't store it on the site or add you to a list.</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <!-- Footer will be populated by navigation.js -->
+    </footer>
+
+    <script src="assets/js/navigation.js"></script>
+    <script src="data/providers/northwestern-medicine.js"></script>
+    <script src="data/providers/duke-health.js"></script>
+    <script src="data/providers/hca-healthcare.js"></script>
+    <script src="assets/js/providers.js"></script>
+    <script src="assets/js/request-form.js"></script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letters and tools - HIE Opt-Out Guide</title>
+    <meta name="description" content="A letter asking your provider to opt you out of record sharing, questions to ask, your HIPAA rights, and where to complain.">
+    <meta name="theme-color" content="#ffd45c">
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/shared.css">
+</head>
+<body>
+    <nav class="nav">
+        <!-- Navigation will be populated by navigation.js -->
+    </nav>
+
+    <main>
+        <div class="band">
+            <div class="container">
+                <h1>Letters and tools</h1>
+                <p>A letter to send your provider, questions to ask, and where to complain.</p>
+                <nav class="toc"></nav>
+            </div>
+        </div>
+
+        <section class="section" id="templates">
+            <div class="container">
+                <h2>Letters to send</h2>
+                <div class="note caution">
+                    <h2>This letter doesn't replace your state's form</h2>
+                    <p>It's for a doctor, clinic or hospital. <a href="states.html">Follow your state's steps</a> first, then send one letter to each provider.</p>
+                    <p>It may also stop emergency doctors from finding your records through national networks, even if your state's exchange allows emergency access. If that worries you, ask the provider first, or keep the emergency line in the letter.</p>
+                </div>
+                <div class="templates">
+                    <div class="record" id="letter">
+                        <h3>Opt-out letter</h3>
+                        <p>Asks a provider to stop sharing your records through exchanges and networks.</p>
+                        <div class="btn-row"><button type="button" class="btn" data-copy="letter">Copy</button><button type="button" class="btn quiet" data-download="letter">Download as text</button></div>
+                        <p role="status" data-status="letter"></p>
+                        <pre class="sheet" data-text="letter" tabindex="0" role="region" aria-label="Opt-out letter">[Your name]
+[Address where you want the reply sent]
+[Phone number]
+
+[Date]
+
+To: Privacy Officer or Medical Records Department
+[Hospital or clinic name]
+[Address]
+
+Re: Request to opt out of health information exchange
+
+Patient name: [Full name]
+Date of birth: [Your date of birth. Leave it out of ordinary email]
+Medical record number: [If you know it. Leave out of ordinary email]
+
+I ask you to stop making my records available to other organizations through health information exchanges and national record-sharing networks. This includes any of these that you use:
+
+- State, regional or local health information exchanges
+- Epic Care Everywhere
+- Carequality
+- CommonWell
+- eHealth Exchange
+- TEFCA
+
+If I gave consent for this sharing before, I withdraw it.
+
+Please process my opt-out first, using your own form or process if you have one. If you need a form from me, please send it. Separately, for any network your opt-out doesn't cover, please treat this letter as a request for a restriction under HIPAA, 45 CFR 164.522(a). If you refuse that request, my opt-out still stands.
+
+[Optional. Delete this line if you don't agree: You may share my records with providers treating me in a medical emergency.]
+
+I am not asking you to stop:
+
+- using my records to care for me at your organization
+- sending what is needed for a referral, prescription or test that I have agreed to
+- billing my health plan, except for anything I have paid for in full and asked you not to share with it
+- sharing that the law requires
+
+Please reply in writing and tell me:
+
+1. Which exchanges and networks you use
+2. For each one, whether you have opted me out, and from what date
+3. If you can't or won't opt me out of one, the reason, and who I should contact instead
+4. Whether my records could still be seen through any of them in an emergency
+5. Whether an exchange keeps a copy of records you already shared
+6. How I can change my mind later
+
+If you need to confirm who I am, please tell me how.
+
+Thank you.
+
+[Signature]
+[Printed name]
+[If you are signing for someone else, your relationship to the patient]</pre>
+                    </div>
+                    <div class="record" id="form">
+                        <h3>Questions to ask first</h3>
+                        <p>Use this if you want to know what a provider shares before you decide.</p>
+                        <div class="btn-row"><button type="button" class="btn" data-copy="form">Copy</button><button type="button" class="btn quiet" data-download="form">Download as text</button></div>
+                        <p role="status" data-status="form"></p>
+                        <pre class="sheet" data-text="form" tabindex="0" role="region" aria-label="Questions about record sharing">Questions about record sharing
+
+To: [Hospital or clinic name], Privacy Officer or Medical Records Department
+
+Patient name: ________________________
+Your name and relationship, if you are asking for someone else: ________________________
+
+1. Which health information exchanges and national networks do you use? Please include Care Everywhere, Carequality, CommonWell, eHealth Exchange, TEFCA and any state or regional exchange.
+2. Are my records available through each one now?
+3. Do you have an opt-out on file for me? Which networks does it cover, and from what date?
+4. How do I opt out of each one, and how do I change my mind later?
+5. If I opt out, can my records still be seen in an emergency?
+6. Can you tell me who has looked at my records through an exchange?
+
+Please reply to me by:
+[ ] Patient portal message
+[ ] Mail to this address: ________________________
+[ ] Phone at this number: ________________________
+
+Signature: ________________________
+Date: ________________________</pre>
+                    </div>
+                </div>
+                <div class="cols">
+                    <div>
+                        <h3>How to send it</h3>
+                        <p>Your patient portal, mail or handing it in are the safest ways. Ordinary email may not be private. If email is the only option, leave out your date of birth, record number and health details. Never include your full Social Security number.</p>
+                    </div>
+                    <div>
+                        <h3>If they say no</h3>
+                        <p>Ask for the reason in writing, and check your state's page for a stronger right. Federal law usually lets a provider refuse, so a no isn't always a violation.</p>
+                    </div>
+                </div>
+                <p class="contact-source">These are samples, not legal advice. No lawyer or privacy officer has reviewed them.</p>
+            </div>
+        </section>
+
+        <section class="section tint" id="tools">
+            <div class="container">
+                <h2>Checklist</h2>
+                <div class="checklist">
+                    <p id="checklist-progress" role="status"></p>
+                    <label class="check"><input type="checkbox"> <span>Read your state's steps</span></label>
+                    <label class="check"><input type="checkbox"> <span>List every provider you want to contact</span></label>
+                    <label class="check"><input type="checkbox"> <span>Bring photo ID</span></label>
+                    <label class="check"><input type="checkbox"> <span>Bring your letter or form</span></label>
+                    <label class="check"><input type="checkbox"> <span>Write down your medicines, allergies and conditions</span></label>
+                    <label class="check"><input type="checkbox"> <span>Ask for written confirmation</span></label>
+                    <button type="button" class="btn quiet" id="checklist-clear">Clear checklist</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="rights">
+            <div class="container">
+                <h2>Your rights under HIPAA</h2>
+                <div class="stack">
+                    <ul>
+                        <li>Get a copy of your health records, and ask for corrections</li>
+                        <li>Get a provider's or insurer's privacy notice</li>
+                        <li>Ask for limits on how your information is used or shared. Providers can usually say no. They must agree if you <a href="faq.html#pay-in-full">paid in full yourself</a> and ask them not to tell your health plan, unless the law requires it</li>
+                        <li>Ask to be contacted at another address or phone number</li>
+                        <li>Ask for a list of some of the places your information was sent. It leaves out sharing for treatment, payment and running the organization</li>
+                    </ul>
+                    <p class="contact-source">Sources: <a href="https://www.hhs.gov/hipaa/for-individuals/guidance-materials-for-consumers/index.html" target="_blank" rel="noopener">Your rights under HIPAA</a>, <a href="https://www.law.cornell.edu/cfr/text/45/164.522" target="_blank" rel="noopener">45 CFR 164.522</a>, <a href="https://www.law.cornell.edu/cfr/text/45/164.528" target="_blank" rel="noopener">45 CFR 164.528</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section tint" id="addiction-records">
+            <div class="container">
+                <h2>Addiction treatment records</h2>
+                <div class="stack">
+                    <p>Federal rules (42 CFR Part 2) give extra protection to records from federally assisted addiction treatment programs. They don't cover every doctor who treats addiction.</p>
+                    <ul>
+                        <li>With few exceptions, such as medical emergencies, the program needs your written consent to share</li>
+                        <li>Read the consent form closely. One signature can now cover all future sharing for treatment, payment and health care operations, and hospitals and insurers can then share the records again as HIPAA allows</li>
+                        <li>You can withdraw consent in writing. That doesn't undo sharing that already happened</li>
+                        <li>The records can't be used against you in legal proceedings without your consent or a court order</li>
+                    </ul>
+                    <p class="contact-source">Sources: <a href="https://www.hhs.gov/hipaa/part-2/index.html" target="_blank" rel="noopener">HHS on Part 2</a>, <a href="https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-2" target="_blank" rel="noopener">42 CFR Part 2</a></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="complain">
+            <div class="container">
+                <h2>Where to complain</h2>
+                <div class="stack">
+                    <p>If you think a provider or insurer broke the privacy rules, you can file a complaint with the federal health department's Office for Civil Rights. File within 180 days of when you found out. They can extend this for a good reason. The same office handles complaints about addiction treatment records.</p>
+                    <p><a href="https://www.hhs.gov/hipaa/filing-a-complaint/index.html" target="_blank" rel="noopener">File a HIPAA complaint</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <!-- Footer will be populated by navigation.js -->
+    </footer>
+
+    <script src="assets/js/navigation.js"></script>
+    <script src="assets/js/resources.js"></script>
+</body>
+</html>
