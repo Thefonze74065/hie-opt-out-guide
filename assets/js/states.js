@@ -74,8 +74,10 @@ function renderState(state, code) {
 	const verified = state.verified;
 	const checkedDate = verified && longDate(verified.date);
 	const stepsTitle = ['opt-out', 'varies'].includes(hie.type) ? 'How to opt out' : 'What you can do';
+	const emergency = optOut.emergencyAccess ? `${optOut.emergencyAccess} National networks have their own rules.`
+		: optOut.available ? 'We couldn\'t confirm whether your records can still be seen in an emergency after you opt out. Ask the exchange or your provider before you decide.' : '';
 	const facts = [
-		optOut.emergencyAccess ? `<dt>In an emergency</dt><dd>${optOut.emergencyAccess} National networks have their own rules.</dd>` : '',
+		emergency ? `<dt>In an emergency</dt><dd>${emergency}</dd>` : '',
 		optOut.exceptions ? `<dt>Good to know</dt><dd>${optOut.exceptions}</dd>` : ''
 	].join('');
 

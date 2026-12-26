@@ -6,6 +6,8 @@ A website to help people opt out of Health Information Exchange (HIE) sharing an
 
 This website gives state-by-state information about opting out of Health Information Exchange networks, along with pages on providers, prescriptions, insurance and federal programs.
 
+It was developed in a private repository from August 2025, and published here in December 2026 without the earlier commit history.
+
 ## Verification Status
 
 The site was checked in December 2026. It was researched with AI, and the entries were checked by a person against the sources listed on each page.
@@ -122,7 +124,7 @@ The site was checked in December 2026. It was researched with AI, and the entrie
 
 ## Contributing
 
-We welcome contributions to expand coverage to more states and providers. Please:
+We welcome contributions that keep state entries current and add more providers. Please:
 
 1. Fork the repository
 2. Update state or provider data files following our data structure, and include your sources
