@@ -46,7 +46,7 @@ window.stateData['ca'] = {
                 "For Manifest MedEx, use its online form or call 1-510-683-1313. It confirms by email",
                 "Ask the other exchanges your providers use how to opt out of them too"
             ],
-            "emergencyAccess": null,
+            "emergencyAccess": "If you opt out of Manifest MedEx, your information will not be available through it, even in an emergency.",
             "exceptions": "Opting out of one exchange doesn't cover the others. With Manifest MedEx, information sent to approve services can still be shared, and anything already shared isn't recalled."
         }
     },
